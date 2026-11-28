@@ -1,0 +1,4 @@
+# Tus datos reales no van al repo
+*.db
+dashboard-ventas.html
+__pycache__/
